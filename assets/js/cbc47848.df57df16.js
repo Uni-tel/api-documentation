@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkdocusaurus_classic_typescript)?globalThis.webpackChunkdocusaurus_classic_typescript:globalThis.webpackChunkdocusaurus_classic_typescript=[]).push([[620],{4642(s){s.exports=JSON.parse('{"tags":[{"label":"welcome","permalink":"/api-documentation/blog/tags/welcome","count":1}]}')}}]);

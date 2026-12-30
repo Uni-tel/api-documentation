@@ -1,0 +1,1 @@
+(Array.isArray(globalThis.webpackChunkdocusaurus_classic_typescript)?globalThis.webpackChunkdocusaurus_classic_typescript:globalThis.webpackChunkdocusaurus_classic_typescript=[]).push([[8577],{549(s,c,a){"use strict";a.d(c,{A:()=>u});var u=a(8291)},5741(){}}]);

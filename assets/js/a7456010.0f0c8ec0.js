@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkdocusaurus_classic_typescript)?globalThis.webpackChunkdocusaurus_classic_typescript:globalThis.webpackChunkdocusaurus_classic_typescript=[]).push([[1235],{8552(s){s.exports=JSON.parse('{"name":"docusaurus-plugin-content-pages","id":"default"}')}}]);
